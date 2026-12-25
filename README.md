@@ -22,6 +22,7 @@ They are sorted by the date they were posted on my blog.
 [P1600X 118GB](https://freshflash4096.github.io/intel-optane-ssd-p1600x-118gb-review/)     
 [P5430 3.84TB & P5430 7.68TB](https://freshflash4096.github.io/intel-solidigm-p5430-review/)     
 [P5316 15.36TB](https://freshflash4096.github.io/intel-solidigm-d5-p5316-16tb-review/)     
+[Optane DC SSD P5800X 400GB](https://freshflash4096.github.io/intel-optane-ssd-dc-p5800x-400gb/)     
 
 ### Micron SSD Review   
 [P3 Plus 2TB](https://freshflash4096.github.io/micron-crucial-p3-plus-2tb-review/)   
@@ -46,6 +47,9 @@ They are sorted by the date they were posted on my blog.
 ### Western Digital SSD Review   
 [SN850X 4TB](https://freshflash4096.github.io/western-digital-sn850x-4tb-review/)     
 [SN8100 2TB](https://freshflash4096.github.io/sn8100-2tb-review/)     
+
+### KIOXIA SSD Review   
+[FL6 1.6TB](https://freshflash4096.github.io/kioxia-fl6-1-6tb-review/)     
 
 ### Extra   
 [China 64GB](https://freshflash4096.github.io/somnambulist-64gb-review/)   
